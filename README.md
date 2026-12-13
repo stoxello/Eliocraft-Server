@@ -1,13 +1,19 @@
-# Eliocraft Server
+# Eliocraft Classic Server (MonoGame Edition)
 
-Binary-only releases of the Eliocraft dedicated server. Source remains
-private; this repository holds only compiled server binaries and checksums.
+This dedicated server hosts multiplayer worlds for **Eliocraft Classic**,
+the original game built with MonoGame. The new edition of Eliocraft is
+being developed in Unity.
 
-Eliocraft is a voxel survival game with territory claims, factions,
+Server operators can download the [Windows and Linux server releases](https://github.com/stoxello/Eliocraft-Server/releases).
+Players can get the [Classic client and launcher](https://github.com/stoxello/Eliocraft-Releases).
+
+This repository distributes compiled server binaries and checksums.
+The server source code is private.
+
+Eliocraft Classic is a voxel survival game with territory claims, factions,
 sieges, procedural worlds, wildlife, minigames, and an authoritative plugin
 system. A network gateway (port `25599`) routes players to hub, survival, and
-minigame backends. The dedicated server is the authoritative simulation for the
-game client `Eliocraft`.
+minigame backends. The dedicated server runs the simulation for Classic clients.
 
 ## System requirements
 
